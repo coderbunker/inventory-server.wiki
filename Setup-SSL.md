@@ -4,7 +4,7 @@
 
     - Creation command: `certbot certonly --preferred-challenges http --standalone -d url.coderbunker.com`
 
-    - Attention: This only works when the web server is closed
+    - **Attention**: This command only works when the web server is closed
 
     - Notification Email: members@coderbunker.com
 
