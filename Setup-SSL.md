@@ -1,4 +1,4 @@
-1. Install certbot command
+1. [Install](https://certbot.eff.org/lets-encrypt/ubuntuartful-other) certbot command
 
 2. Create certificates
 
