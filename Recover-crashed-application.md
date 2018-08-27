@@ -1,4 +1,4 @@
-When the application shows `502`, use the following steps to recover.
+When the application shows **502 ERROR**, use the following steps to recover.
 
 1. SSH into the application server.
 
